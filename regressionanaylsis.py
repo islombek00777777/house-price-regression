@@ -50,4 +50,5 @@ y_test=np.asanyarray(test_set[['prices']])
 y_hat=ml_model.predict(x_test)
 
 mean_absolute_error(y_hat,y_test)
+print('Xayr')
 
